@@ -113,6 +113,6 @@ El análisis permitió identificar diferencias en las ventas y utilidades entre 
 
 ---
 
-## Autor
+## Nombre y Apellido:
 
 María Vasquez Julca
