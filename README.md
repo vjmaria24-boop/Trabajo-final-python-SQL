@@ -2,9 +2,9 @@
 
 ## Descripción del proyecto
 
-Este proyecto corresponde al Trabajo Final del módulo **Friendly SQL & Python para Analytics**.
+Este proyecto corresponde al Trabajo Final del módulo **Introducción a SQL y Python para Análisis de Datos**.
 
-Se desarrolló un Análisis Exploratorio de Datos (EDA) utilizando un conjunto de datos de ventas ficticias, aplicando técnicas de limpieza, exploración, visualización y consultas SQL para obtener información relevante que apoye la toma de decisiones empresariales.
+Se desarrolló un Análisis Exploratorio de Datos utilizando un conjunto de datos de ventas ficticias, aplicando técnicas de limpieza, exploración, visualización y consultas SQL para obtener información relevante que apoye la toma de decisiones empresariales.
 
 ---
 
@@ -115,4 +115,4 @@ El análisis permitió identificar diferencias en las ventas y utilidades entre 
 
 ## Autor
 
-Franco Torres
+María Vasquez Julca
